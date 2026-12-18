@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Dasar Pemrograman Web",
+    "category": "Teknologi",
+    "detail": "Tim Pustaka",
+    "extra": "120 halaman",
+    "description": "Materi pengantar dan referensi pembelajaran Dasar Pemrograman Web."
+  },
+  {
+    "id": 2,
+    "title": "Algoritma dan Struktur Data",
+    "category": "Teknologi",
+    "detail": "R. Pratama",
+    "extra": "144 halaman",
+    "description": "Materi pengantar dan referensi pembelajaran Algoritma dan Struktur Data."
+  },
+  {
+    "id": 3,
+    "title": "Basis Data",
+    "category": "Teknologi",
+    "detail": "A. Wijaya",
+    "extra": "168 halaman",
+    "description": "Materi pengantar dan referensi pembelajaran Basis Data."
+  },
+  {
+    "id": 4,
+    "title": "Pengantar Manajemen",
+    "category": "Bisnis",
+    "detail": "Tim Pustaka",
+    "extra": "192 halaman",
+    "description": "Materi pengantar dan referensi pembelajaran Pengantar Manajemen."
+  },
+  {
+    "id": 5,
+    "title": "Strategi Bisnis",
+    "category": "Bisnis",
+    "detail": "R. Pratama",
+    "extra": "216 halaman",
+    "description": "Materi pengantar dan referensi pembelajaran Strategi Bisnis."
+  },
+  {
+    "id": 6,
+    "title": "Cerita Nusantara",
+    "category": "Bisnis",
+    "detail": "A. Wijaya",
+    "extra": "240 halaman",
+    "description": "Materi pengantar dan referensi pembelajaran Cerita Nusantara."
+  }
+]
